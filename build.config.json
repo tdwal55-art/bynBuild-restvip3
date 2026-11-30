@@ -1,0 +1,7 @@
+{
+  "projectName": "متجر ريست VIP",
+  "version": "v4.0-luxury-github",
+  "currency": "SDG",
+  "instantPurchase": true,
+  "entryPoint": "index.html"
+}
